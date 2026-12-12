@@ -15,13 +15,30 @@
 <link rel="canonical" href="https://drublev77-ux.github.io/tpf-technology/">
 <link rel="icon" type="image/png" href="favicon.png">
 <style>
-body{font-family:system-ui,sans-serif;max-width:760px;margin:48px auto;padding:0 20px;line-height:1.6;color:#1C2733}
+body{font-family:system-ui,sans-serif;max-width:760px;margin:48px auto;padding:0 20px;line-height:1.6;color:#1C2733;overflow-wrap:anywhere}
 h2{margin-top:2.2em;padding-top:1.4em;border-top:1px solid #e3e8ee}
 h3{margin-bottom:.2em}
 ul{padding-left:1.2em}
 li{margin:.5em 0}
 .lead{color:#45535f}
 .note{color:#5b6b7c;font-size:.95em}
+.cards{list-style:none;padding:0;margin:1.2em 0;display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(280px,1fr))}
+.cards li{margin:0;padding:14px 16px;border:1px solid #e3e8ee;border-radius:10px;background:#fbfcfd}
+.chips{list-style:none;padding:0;margin:1.2em 0;display:grid;gap:8px 18px;grid-template-columns:repeat(auto-fit,minmax(220px,1fr))}
+.chips li{margin:0;padding-left:1em;position:relative}
+.chips li::before{content:"•";position:absolute;left:0;color:#5b6b7c}
+.stats{list-style:none;padding:0;margin:1.2em 0;display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(150px,1fr))}
+.stats li{margin:0;display:flex;flex-direction:column;gap:2px;padding:12px 14px;border:1px solid #e3e8ee;border-radius:10px}
+.stats strong{font-size:1.25em}
+.stats span{color:#45535f;font-size:.95em}
+@media (max-width:600px){
+body{padding:0 16px;margin:28px auto}
+h1{font-size:1.9rem}
+h2{font-size:1.35rem;margin-top:1.8em;padding-top:1.1em}
+.cards,.chips,.stats{grid-template-columns:1fr}
+.cards li{padding:12px 14px}
+li{margin:.4em 0}
+}
 </style>
 </head>
 <body>
@@ -34,7 +51,7 @@ li{margin:.5em 0}
 <section>
 <h2>What we build</h2>
 <p class="lead">From request and estimate to launch — on one platform. The source code and all rights stay with you.</p>
-<ul>
+<ul class="cards">
 <li><strong>Landing pages and websites</strong> — one page or several: design, copy from your facts, mobile layout, a request form delivered to your e-mail. <a href="https://tpf-technology.com/en/websites">Learn more</a></li>
 <li><strong>Web applications</strong> — a site with a database and an admin area: bookings, requests, a catalogue, a schedule. You manage the data yourself, without a developer. Staff or clients can sign in, each with their own role. <a href="https://tpf-technology.com/en/web-apps">Learn more</a></li>
 <li><strong>Online shops</strong> — catalogue, cart, checkout, stock tracking and card payment. Products and orders live in your admin area. <a href="https://tpf-technology.com/en/online-shops">Learn more</a></li>
@@ -48,7 +65,7 @@ li{margin:.5em 0}
 <section>
 <h2>We automate routine processes</h2>
 <p>Requests, reminders, documents and data exchange between services run by themselves — in an application we build around your process. You only check the result.</p>
-<ul>
+<ul class="chips">
 <li>No request gets lost</li>
 <li>Reminders and summaries</li>
 <li>Letters without manual mailing</li>
@@ -62,7 +79,7 @@ li{margin:.5em 0}
 <section>
 <h2>What it costs</h2>
 <p>The price depends on the scope. You get the estimate free and before paying; half is due before we start, half before release.</p>
-<ul>
+<ul class="cards">
 <li><strong>Landing page</strong> — one page with a request form: design, copy from your facts, mobile layout, publishing. <em>By estimate.</em></li>
 <li><strong>Multi-page website</strong> — three pages or more: services, prices, contacts, a request form delivered to your e-mail. <em>By estimate.</em></li>
 <li><strong>Web application</strong> — a site with a database and an admin area: bookings, requests, a catalogue, a schedule — you manage the data yourself. <em>By estimate.</em></li>
@@ -78,11 +95,11 @@ li{margin:.5em 0}
 <section>
 <h2>Why us</h2>
 <p>Your order page shows the status at any moment. You accept the work before the final payment, and the source code and all rights are yours.</p>
-<ul>
-<li><strong>100%</strong> — code ownership is yours</li>
-<li><strong>50/50</strong> — payment: before start and after acceptance</li>
-<li><strong>1 h</strong> — usually to a free estimate</li>
-<li><strong>All</strong> — languages: write in yours, we reply in it</li>
+<ul class="stats">
+<li><strong>100%</strong><span>code ownership is yours</span></li>
+<li><strong>50/50</strong><span>payment: before start and after acceptance</span></li>
+<li><strong>1 h</strong><span>usually to a free estimate</span></li>
+<li><strong>All</strong><span>languages: write in yours, we reply in it</span></li>
 </ul>
 </section>
 
